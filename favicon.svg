@@ -1,0 +1,6 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+<rect width="64" height="64" fill="#3D2F33" rx="14"/>
+<g fill="none" stroke="#FCF9F7" stroke-width="2.5">
+<ellipse cx="32" cy="32" rx="10" ry="29" transform="rotate(45 32 32)"/>
+<ellipse cx="32" cy="32" rx="10" ry="29" transform="rotate(-45 32 32)"/>
+</g><path fill="#F0CFCB" d="M32 18Q33 31 45 32Q33 33 32 46Q31 33 19 32Q31 31 32 18"/></svg>

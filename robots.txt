@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pixie-beauty-salon-sharjah.vercel.app/sitemap.xml
